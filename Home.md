@@ -1,1 +1,1 @@
-Welcome to the Twiccian wiki! We will be posting some information on the API's and languages used to make Twiccian soon.
+Welcome to the Twiccian Wiki! The Twicci? We will be posting some information on the API's and languages used to make Twiccian soon.
