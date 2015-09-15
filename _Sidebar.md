@@ -1,3 +1,3 @@
 Coming Soon:
 
-Add links to fellow repos.
+Add quick links to fellow repos.
