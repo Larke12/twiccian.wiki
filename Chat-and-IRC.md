@@ -1,0 +1,1 @@
+This page will house our joyful times with IRC and the Twitch Chat, from internet relays to colorful emotes.
