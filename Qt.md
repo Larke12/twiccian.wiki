@@ -1,1 +1,0 @@
-This page will house our findings and experience with Qt (/ˈkjuːt/ "cute", or unofficially as Q-T cue-tee) .
