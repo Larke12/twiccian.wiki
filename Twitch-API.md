@@ -1,0 +1,1 @@
+This page will house our findings and experiences with the Twitch API, which may be found in greater detail [here](https://github.com/justintv/twitch-api).
