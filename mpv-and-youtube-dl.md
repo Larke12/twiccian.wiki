@@ -1,0 +1,1 @@
+This page will be for our pain and suffering of making mpv and youtube-dl work, but that's mostly a Cinnamon/Gnome 3 problem.
