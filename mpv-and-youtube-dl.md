@@ -1,1 +1,1 @@
-This page will be for our pain and suffering of making [mpv](https://github.com/mpv-player/mpv) and [youtube-dl](https://github.com/rg3/youtube-dl) work, but that's mostly a Cinnamon/Gnome 3 problem.
+This page will be for our pain and suffering of making [mpv](https://github.com/mpv-player/mpv) and [youtube-dl](https://github.com/rg3/youtube-dl) work, but that's mostly a Cinnamon (goddammit Ryan) problem.
